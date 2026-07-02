@@ -26,4 +26,4 @@ A full-stack AI-powered app that summarizes any text instantly.
 
 ## Live Demo
 
-[Link to your Vercel deployment]
+https://ai-text-summarizer-mu-bice.vercel.app/
